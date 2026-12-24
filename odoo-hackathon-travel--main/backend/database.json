@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "name": "tanisha",
+      "email": "t@gmail.com",
+      "password": "123123",
+      "role": "Premium Traveler",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=tanisha&backgroundColor=e2e8f0",
+      "_id": "19e6331e-7b73-498f-8218-214bde635695",
+      "createdAt": "2026-08-22T09:52:07.950Z"
+    }
+  ],
+  "trips": []
+}
